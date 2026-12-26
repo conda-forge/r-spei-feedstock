@@ -3,7 +3,7 @@
 
 package:
   name: r-spei
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: bcd6934c6875d3ab537635e8e536203381534d8dfe3b7dc944215a20db354e84
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
